@@ -1,5 +1,7 @@
 # Deep Learning-Based Delta-Neutral Statistical Arbitrage on Perpetual Funding Rates
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 This repository is a course-project prototype for a hybrid quantitative-research and DeFi-system workflow.
 
 The project asks one concrete question:
